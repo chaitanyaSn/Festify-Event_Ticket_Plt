@@ -28,7 +28,7 @@ public class Event {
     @Column(name = "name", nullable = false)
     private String name;
 
-    @Column(name = "start")
+    @Column(name = "event_start")
     private LocalDateTime eventStart;
 
     @Column(name = "event_end")  // renamed from "end"
